@@ -58,6 +58,11 @@ experiences:
         company: Cadence 
         details: |
           - Worked on GPU-accelerated Statistical Static Timing Analysis. 
+      - role: Research Scientist Intern 
+        time: 2026.5 - 2026.8 
+        company: KLA 
+        details: |
+          - Worked on GPU-accelerated physics and computational metrology simulations. 
       - role: Research Assistant
         time: 2023.9 - Present
         company: University of Wisconsin-Madison
